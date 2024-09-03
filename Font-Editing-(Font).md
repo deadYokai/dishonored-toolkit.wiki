@@ -5,8 +5,7 @@ python unpack.py UI_Loading_SF_LOC_INT.upk --split
 ```
 `--split` needed to create a `UI_Loading_SF_LOC_INT` directory in `_DYextracted`
 
-## Patching a `.Font` files
-
+## Prepare
 1. You need to make sure that the file is next to the `.Texture2D` file
 
    ex. `ChaletComprime-CologneEighty.0.Font` alongside with `ChaletComprime-CologneEighty_PageA.4.Texture2D`
@@ -17,7 +16,7 @@ python unpack.py UI_Loading_SF_LOC_INT.upk --split
 ```
  !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~ €„ˆ‹Œ‘’“”–—˜™›œ¡¢£¨©ª«­®°²³´¹º»¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜßàáâãäåæçèéêëìíîïñòóôõöøùúûüýÝ¥§Ÿ…АБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЬЮЯабвгґдеєжзиіїйклмнопрстуфхцчшщьюя
 ```
-5. Patch a `.Font` file with a command, it will move patched files to `_DYpatched` folder:
+## Patching a `.Font` files
 
 - _Using a file_:
 ```
@@ -29,7 +28,10 @@ python fontEdit.py -p _DYextracted/UI_Loading_SF_LOC_INT/ChaletComprime-CologneE
 python fontEdit.py -p _DYextracted/UI_Loading_SF_LOC_INT/ChaletComprime-CologneEighty.0.Font SofiaSans.ttf " !\"#\$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~ €„ˆ‹Œ‘’“”–—˜™›œ¡¢£¨©ª«­®°²³´¹º»¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜßàáâãäåæçèéêëìíîïñòóôõöøùúûüýÝ¥§Ÿ…АБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЬЮЯабвгґдеєжзиіїйклмнопрстуфхцчшщьюя"
 ```
 
-If no charset has been provided, it will use a default charset inside a `.Font` file
+
+It will move patched files to `_DYpatched` folder.
+
+If no charset has been provided, it will use a default charset inside a `.Font` file.
 
 ## Patching a `upk`
 After you need to patch your `upk` file:
