@@ -12,7 +12,7 @@ python unpack.py UI_Loading_SF_LOC_INT.upk --split
 
 2. Choose your preferred TTF/OTF font
 3. Put your TTF/OTF font to a comfortable place
-4. Prepare a charset(symbols that should be in the game, 'space' should also be present), you can put this in txt file. For example:
+4. Prepare a charset(symbols that should be in the game, 'space' symbol should also be present), you can put this in txt file. For example:
 ```
  !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~ €„ˆ‹Œ‘’“”–—˜™›œ¡¢£¨©ª«­®°²³´¹º»¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜßàáâãäåæçèéêëìíîïñòóôõöøùúûüýÝ¥§Ÿ…АБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЬЮЯабвгґдеєжзиіїйклмнопрстуфхцчшщьюя
 ```
