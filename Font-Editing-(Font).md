@@ -39,3 +39,8 @@ After you need to patch your `upk` file:
 python patch.py UI_Loading_SF_LOC_INT.upk --split
 ```
 `--split` needed to get files from a `UI_Loading_SF_LOC_INT` directory in `_DYpatched`
+
+
+### Notice
+
+If your font is too big/small change a `fontHeight` value in `_DYextracted/<package>/_<font>/fontInfo.json` (`_DYextracted/UI_Loading_SF_LOC_INT/_ChaletComprime-CologneEighty.0.Font/fontInfo.json`)
